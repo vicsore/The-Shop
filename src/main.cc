@@ -11,7 +11,7 @@ Room change_room_check(std::string choice) {
 	if (choice == "shop") return Room::Shop;
 	if (choice == "forge") return Room::Forge;
 	if (choice == "garden") return Room::Garden;
-	if (choice == "exit") exit(0);
+	if (choice == "exit" || choice == "quit") exit(0);
 	return Room::Invalid;
 }
 
