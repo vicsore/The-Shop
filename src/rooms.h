@@ -23,7 +23,7 @@ void fix_sword(Sword& sword);
 
 // The rooms respective functions and logic
 // Return the next Room state if wanting to leave current Room
-Room shop();
+Room shop(std::vector<Sword>& swords);
 Room forge(std::vector<Sword>& swords);
 Room garden();
 

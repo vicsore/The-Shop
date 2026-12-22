@@ -8,12 +8,38 @@ using namespace std;
 
 const string FORGE_ART = read_file("assets/forge.txt");
 
+
+Room forge(vector<Sword>& swords) {
+	string choice = "";
+	cout << FORGE_ART << endl;
+	cout << "sword - Forge sword" << endl;
+	cout << "hammer - Hammer sword" << endl;
+
+	while (true) {
+		cout << ">> ";
+		cin >> choice;
+		Room room_candidate = change_room_check(choice);
+		if (room_candidate != Room::Invalid) return room_candidate;
+
+		if (choice == "sword") {
+			swords.push_back(forge_sword());
+			return Room::Forge;
+		}
+		else if (choice == "hammer") {
+			fix_sword(swords.back());
+			return Room::Forge;
+		}
+	}
+}
+
+
 Sword forge_sword() {
   int length;
   cout << "Length of sword: ";
 	cin >> length;
 	return Sword("sword", 100, length, 4);
 }
+
 
 void fix_sword(Sword& sword) {
 	string choice = "";
@@ -41,29 +67,6 @@ void fix_sword(Sword& sword) {
 
 		cout << ">> ";
 		cin >> choice;
-	}
-}
-
-Room forge(vector<Sword>& swords) {
-	string choice = "";
-	cout << FORGE_ART << endl;
-	cout << "sword - Forge sword" << endl;
-	cout << "hammer - Hammer sword" << endl;
-
-	while (true) {
-		cout << ">> ";
-		cin >> choice;
-		Room room_candidate = change_room_check(choice);
-		if (room_candidate != Room::Invalid) return room_candidate;
-
-		if (choice == "sword") {
-			swords.push_back(forge_sword());
-			return Room::Forge;
-		}
-		else if (choice == "hammer") {
-			fix_sword(swords.back());
-			return Room::Forge;
-		}
 	}
 }
 

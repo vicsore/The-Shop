@@ -7,7 +7,6 @@
 
 using namespace std;
 
-
 Room change_room_check(std::string choice) {
 	if (choice == "shop") return Room::Shop;
 	if (choice == "forge") return Room::Forge;
@@ -15,7 +14,6 @@ Room change_room_check(std::string choice) {
 	if (choice == "exit") exit(0);
 	return Room::Invalid;
 }
-
 
 int main()
 {
@@ -27,7 +25,7 @@ int main()
         switch (current)
         {
             case Room::Shop:
-                current = shop();
+                current = shop(swords);
                 break;
             case Room::Forge:
                 current = forge(swords);

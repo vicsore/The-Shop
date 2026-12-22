@@ -6,7 +6,7 @@ using namespace std;
 
 const string SHOP_ART = read_file("assets/shop.txt");
 
-Room shop() {
+Room shop(vector<Sword>& swords) {
 	string choice = "";
 	cout << SHOP_ART << endl;
 
