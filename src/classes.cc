@@ -12,7 +12,7 @@ Item::Item(string name, int price)
 {
     this->name = name;
     this->price = price;
-    this->art = read_file(name + ".txt");
+    this->art = read_file("assets/" + name + ".txt");
 }
 
 void Item::print_art()

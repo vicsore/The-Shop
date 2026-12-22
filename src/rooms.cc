@@ -5,9 +5,9 @@
 #include "rooms.h"
 using namespace std;
 
-string SHOP_ART = read_file("shop.txt");
-const string FORGE_ART = read_file("forge.txt");
-const string GARDEN_ART = read_file("garden.txt");
+const string SHOP_ART = read_file("assets/shop.txt");
+const string FORGE_ART = read_file("assets/forge.txt");
+const string GARDEN_ART = read_file("assets/garden.txt");
 
 Sword forge_sword()
 {   
