@@ -1,5 +1,9 @@
-#pragma once
+#ifndef ROOMS_H
+#define ROOMS_H
+
 #include <string>
+#include <vector>
+#include "classes.h"
 
 // Possible rooms
 enum class Room 
@@ -22,3 +26,6 @@ void fix_sword(Sword& sword);
 Room shop();
 Room forge(std::vector<Sword>& swords);
 Room garden();
+
+#endif
+

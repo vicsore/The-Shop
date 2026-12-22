@@ -1,4 +1,6 @@
-#pragma once
+#ifndef CLASSES_H
+#define CLASSES_H
+
 #include <string>
 #include <bitset>
 
@@ -44,3 +46,6 @@ public:
     // Add defect and reroll defects on failure
     bool attempt_fix(int index);
 };
+
+#endif
+

@@ -4,7 +4,7 @@
 #include "classes.h"
 #include "rooms.h"
 using namespace std;
-
+/*
 const string SHOP_ART = read_file("assets/shop.txt");
 const string FORGE_ART = read_file("assets/forge.txt");
 const string GARDEN_ART = read_file("assets/garden.txt");
@@ -50,7 +50,7 @@ void fix_sword(Sword& sword)
         cin >> choice;
     }
 }
-
+*/
 
 Room change_room_check(string choice)
 {
@@ -61,7 +61,7 @@ Room change_room_check(string choice)
     return Room::Invalid;
 }
 
-
+/*
 Room shop()
 {
     string choice = "";
@@ -118,3 +118,4 @@ Room garden()
         if (room_candidate != Room::Invalid) return room_candidate;
     }
 }
+*/
